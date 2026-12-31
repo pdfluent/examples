@@ -103,15 +103,11 @@ The same engine is available outside Rust:
 ## Licensing
 
 The examples in this repository are licensed under the MIT licence (see
-[LICENSE](LICENSE)). The PDFluent SDK they call stays under AGPL-3.0 or a
-commercial licence, at your option. The AGPL is the default and the complete
-product: there is no licence key, no activation call and no tier, every feature
-works in every build, and nothing marks the output. If you cannot accept the
-copyleft obligation, the commercial licence is sold yearly and self-service in
-four options: Commercial (per organisation), OEM Startup and OEM (per product),
-and Priority support (an add-on). Security reports go to hello@pdfluent.com.
+[LICENSE](LICENSE)). The [PDFluent SDK](https://pdfluent.com) they call is MIT licensed from 1.6.0:
+no licence key, every feature in every build. Releases up to and including 1.5.x
+keep the terms they were published under. Security reports go to
+hello@pdfluent.com.
 
-- **Licence terms and prices:** <https://pdfluent.com/sdk/pricing>
 - **Full docs:** <https://pdfluent.com/docs>
 
 ## More resources

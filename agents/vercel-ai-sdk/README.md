@@ -32,4 +32,4 @@ answer: Mock model: the tool result is above.
 
 ## Licence
 
-This example is MIT. It uses `pdfluent` and `pdfluent-mcp`, which are released under AGPL-3.0 or a commercial licence; see the [PDFluent licence page](https://pdfluent.com/license).
+This example is MIT. It uses `pdfluent` and `pdfluent-mcp`, which are MIT licensed (the SDK from 1.6.0); see [pdfluent.com](https://pdfluent.com) and the [SDK docs](https://pdfluent.com/docs).
